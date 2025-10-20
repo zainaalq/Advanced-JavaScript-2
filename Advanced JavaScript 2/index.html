@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Restaurants</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <h1>Metropolia – Student Restaurants</h1>
+
+  <div class="filter-container">
+    <button id="filter-all">Näytä kaikki</button>
+    <button id="filter-sodexo"> Sodexo</button>
+    <button id="filter-compass"> Compass Group</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nimi</th>
+        <th>Yritys</th>
+      </tr>
+    </thead>
+    <tbody id="restaurantsBody"></tbody>
+  </table>
+
+  <div id="modalBackdrop"></div>
+  <div id="modal" role="dialog" aria-modal="true"></div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
